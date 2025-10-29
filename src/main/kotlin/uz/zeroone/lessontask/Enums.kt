@@ -1,0 +1,17 @@
+package uz.zeroone.lessontask
+
+enum class Role {
+    ADMIN, USER
+}
+enum  class ErrorCodes(val code: Int) {
+    USER_NOT_FOUND(100),
+    USER_ALREADY_EXISTS(101),
+    CATEGORY_NOT_FOUND(102),
+    CATEGORY_ALREADY_EXISTS(103),
+    PRODUCT_NOT_FOUND(104),
+    PRODUCT_ALREADY_EXISTS(105),
+    USER_BALANCE_IS_NOT_ENOUGH(106),
+    TRANSACTION_NOT_FOUND(107),
+    LESS_PRODUCT_THAN_REQUIRED(108),
+    ITEMS_FOUND_EMPTY(code = 109)
+}
